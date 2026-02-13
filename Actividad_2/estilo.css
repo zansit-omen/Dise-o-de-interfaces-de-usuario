@@ -1,0 +1,25 @@
+h1 {
+    color: orange; text-align: center;
+}
+
+form {
+     text-align: center;
+}
+label {
+    text-align: center; color: white;
+}
+ input {
+    text-align: center; color: white;
+ }
+ link {
+    text-align: center; color: blue;
+ }
+ a {
+    text-align: center; color:blue;
+ }
+ href {
+    text-align: center; color: blue
+}
+ body {
+    background-color: rgb(145, 124, 221);
+ }
